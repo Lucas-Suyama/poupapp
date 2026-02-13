@@ -1,15 +1,26 @@
 
 import { Aside } from './components/Aside/aside'
-
 import { Container } from './components/Container'
-function App() {
+import { SearchInput } from './components/SearchInput'
+import { Main } from './components/Main'
+import { Typography } from './components/Typography'
 
+function App() {
 
   return (
     <Container>
       <Aside />
-
-     <h1>Poupapp</h1>
+      <Main>
+        <SearchInput placeholder="Procure seu dinheiro..." />
+        <div>
+          <Typography variant="h1">
+            Olá, Lucas!
+          </Typography>
+          <Typography variant="body">
+            Veja como estão suas finanças hoje.
+          </Typography>
+        </div>
+      </Main>
     </Container>
   )
 }
